@@ -110,11 +110,11 @@ This is a project based on:
 
 * the PicoDVI project by Luke Wren - https://github.com/Wren6991/PicoDVI
 
-* Thorsten Brehm for firmware development and board design considerations
+* Thorsten Brehm for firmware development and board design considerations - https://github.com/ThorstenBr/A2DVI-Firmware
 
 * Oliver Schmidt on original idea discussions and design considerations
 
-* Mike Neil for adapting the firmware for v5.x.
+* Mike Neil for adapting the firmware for v5.x. - https://github.com/FarLeftLane/A2DVI-V5-Firmware
 
 # License
 Board design by Ralle Palaveev (c) 2026.
