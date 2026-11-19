@@ -9,10 +9,10 @@ The project is a collaboration with Thorsten Brehm. His related firmware project
 
 For the DVI output to be active, the new firmware developed by Thorsten should be used.
 
-The card also has an alternative analog VGA connector.
+Some early cards also has an alternative analog VGA connector.
 For the VGA output to be active, the [VGA firmware](https://github.com/markadev/AppleII-VGA) developed by Mark Aikens should be used.
 
-The card can produce either an analog VGA or a digital HDMI signal, but not both simultaneously.
+The early cards can produce either an analog VGA or a digital HDMI signal, but not both simultaneously.
 To switch between modes, a firmware update is required and opening/closing connections.
 
 As of v2.0 VGA function is not supported - the card is DVI only.
